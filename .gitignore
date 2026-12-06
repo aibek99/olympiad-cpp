@@ -1,0 +1,35 @@
+# Compiled binaries / Скомпилированные файлы
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.so
+*.dll
+a.out
+bin/
+build/
+cmake-build-*/
+
+# Local test runs / Локальные запуски
+*.tmp
+output.txt
+out.txt
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Code::Blocks / Dev-C++
+*.cbp
+*.depend
+*.layout
+*.dev
+
+# Secrets — never commit / Никогда не коммитить
+.env
+*.env
